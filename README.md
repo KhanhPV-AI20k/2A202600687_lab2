@@ -1,4 +1,4 @@
-# Day 02 AI Product Lab
+# Day 02 AI Product Lab - Phạm Văn Khánh - Mã HV: 2A202600687
 
 Repo nộp bài cá nhân cho Day 02 AI Product Lab.
 
